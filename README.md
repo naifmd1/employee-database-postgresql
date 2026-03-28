@@ -1,4 +1,4 @@
-# Employee Database System 🗄️
+# Employee Database System 
 
 A relational database project built with Python and PostgreSQL.
 
